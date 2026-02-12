@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #0d0d12;
+  color: #e4e4e7;
+}
+
+/* Flash animations — visibles en modo noche */
+@keyframes flashUp {
+  0% { background-color: transparent; }
+  50% { background-color: rgba(52, 211, 153, 0.25); }
+  100% { background-color: transparent; }
+}
+
+@keyframes flashDown {
+  0% { background-color: transparent; }
+  50% { background-color: rgba(248, 113, 113, 0.25); }
+  100% { background-color: transparent; }
+}
+
+.price-flash-up {
+  animation: flashUp 0.5s ease-in-out;
+}
+
+.price-flash-down {
+  animation: flashDown 0.5s ease-in-out;
+}

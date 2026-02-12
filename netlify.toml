@@ -1,0 +1,12 @@
+# Configuración para desplegar en Netlify
+# https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  publish = "dist/demo/browser"
+  command = "npm run build"
+
+# SPA: redirigir todas las rutas a index.html (por si usas router más adelante)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
